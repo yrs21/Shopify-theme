@@ -7,8 +7,8 @@
     {{content_for_header}}
 </head>
 <body>
-    <header><p>Store name Yash Shop</p></header>
+    <header>{%  sections 'header-group' %}</header>
     <main>{{content_for_layout}}</main>
-    <footer><p>Copyright Yash shop</p></footer>
+    <footer>{% sections 'footer-group' %}</footer>
 </body>
 </html>
